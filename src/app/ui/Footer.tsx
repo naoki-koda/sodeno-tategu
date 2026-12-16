@@ -18,6 +18,17 @@ export default function Footer() {
         <p className="mb-2 mb-8">愛知県名古屋市を中心とした建具店</p>
         <p>著作権、及びお客様のプライバシー保護のため、サイト内の写真や内容の無断転載等はお断り致します。</p>
         <p>© SODENO TATEGU.</p>
+        <p className="mt-4 text-sm text-zinc-600">
+          Supported by{' '}
+          <a
+            href="https://www.reewa-web.jp"
+            target="_blank"
+            rel="noopener"
+            className="underline underline-offset-4 hover:text-black"
+          >
+            REEWA WEB
+          </a>
+        </p>
       </div>
       <div className="bg-zinc-800 p-4" />
       <div className="flex justify-center gap-4">
